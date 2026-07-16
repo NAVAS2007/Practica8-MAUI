@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AbsoluteLayoutModificado_Navasito.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+            VerticalOptions="Center">
+            
+            <!-- Imagen 1-->
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="100"     
+                WidthRequest="100"
+                Aspect="AspectFill"
+                HorizontalOptions="Center"
+                SemanticProperties.Description="dot net bot"/>
+            
+            <!--Label 1-->
+            <Label
+                Text="Cristian Navas"
+                Style="{StaticResource Headline}"
+                HorizontalOptions="Center"
+                SemanticProperties.HeadingLevel="Level1"/>
+
+            <Button
+                Text="Boton 1"
+                HorizontalOptions="Center"
+                WidthRequest="200"/>
+
+            <Button
+                Text="Boton 2"
+                HorizontalOptions="Center"
+                WidthRequest="200"/>
+
+            <Button
+                Text="Boton 3"
+                HorizontalOptions="Center"
+                WidthRequest="200"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

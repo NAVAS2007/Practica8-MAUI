@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Controles_Navasito.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

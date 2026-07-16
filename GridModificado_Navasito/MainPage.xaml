@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GridModificado_Navasito.MainPage">
+
+
+    <VerticalStackLayout>
+        <Label
+                Text="Bienvenido a .NET MAUI!"
+                VerticalOptions="Center"
+                HorizontalOptions="Center"/>
+
+        <Grid RowSpacing="6"
+                  ColumnSpacing="6">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100"></RowDefinition>
+                <RowDefinition Height="100"></RowDefinition>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+
+            <!--Imagen 1 Posicion (0,0)-->
+            <Image
+                Source="dotnet_bot.png"
+                Grid.Row="0"
+                Grid.Column="0"
+                Aspect="AspectFit"/>
+
+            <!--Imagen 2 Posicion(0,1)-->
+            <Image
+                Source="dotnet_bot.png"
+               Grid.Row="0"
+               Grid.Column="1"
+               Aspect="AspectFit"/>
+
+            <!--Imagen 3 Posicion(1,0)-->
+            <Image
+                Source="dotnet_bot.png"
+               Grid.Row="1"
+               Grid.Column="0"
+               Aspect="AspectFit"/>
+
+            <!--Imagen 4 Posicion(1,1)-->
+            <Image
+                Source="dotnet_bot.png"
+               Grid.Row="1"
+               Grid.Column="1"
+               Aspect="AspectFit"/>
+
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
